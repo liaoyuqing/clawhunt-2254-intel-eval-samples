@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>甲市权威资讯门户（虚构来源）资讯 RSS</title>
+    <link>https://media-c.example/</link>
+    <atom:link href="https://media-c.example/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>虚构的权威媒体样式来源。全部内容为虚构测试数据，仅用于评测。</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Tue, 01 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <item>
+      <title>工程技术研究中心认定申报启动，甲市给出明确门槛</title>
+      <link>https://media-c.example/articles/v-g02-public.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/v-g02-public.html</guid>
+      <pubDate>Thu, 15 Jan 2026 09:00:00 +0800</pubDate>
+      <category>转载改写</category>
+      <description>甲市产业促进局于2026年1月15日发布转载改写内容，原文链接状态为correct。转载自原始文章 a013。改写要点：标题去掉公文语气改为新闻式表述；正文由条目式改为叙述式；省略发文字号与附件说明；截止日期保留具体时点。</description>
+    </item>
+    <item>
+      <title>工业领域碳达峰试点示范申报启动（转载）</title>
+      <link>https://media-c.example/articles/e001-public.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/e001-public.html</guid>
+      <pubDate>Fri, 06 Feb 2026 09:00:00 +0800</pubDate>
+      <category>链接异常样例</category>
+      <description>甲市产业促进局于2026年2月6日发布转载改写内容，原文链接状态为wrong_path。原文链接状态：wrong_path。关联原始文章：a007。</description>
+    </item>
+    <item>
+      <title>关于2026年度外资研发中心备案申报的通知</title>
+      <link>https://media-c.example/articles/a027-policy.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/a027-policy.html</guid>
+      <pubDate>Fri, 13 Feb 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市科学技术局于2026年2月13日发布通知，明确了申报条件、资金标准与报送截止时间。研发投入门槛：上一年度实际支付不低于 300 万元。人员门槛：专职研发人员不少于 15 人。支持标准：不超过 40 万元一次性支持。申报截止日期：2026-04-17。</description>
+    </item>
+    <item>
+      <title>关于组织申报2026年度企业安全生产标准化二级复评的通知</title>
+      <link>https://media-c.example/articles/a022-policy.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/a022-policy.html</guid>
+      <pubDate>Wed, 11 Mar 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市工业和信息化局于2026年3月11日发布通知，明确了申报条件、资金标准与报送截止时间。申请时点要求：应在证书到期前 3 个月提出。事故要求：近 1 年无较大及以上事故。费用说明：复评不收取评审费用。申报截止日期：2026-05-15。</description>
+    </item>
+    <item>
+      <title>甲市知识产权运营中心年度服务数据发布</title>
+      <link>https://media-c.example/articles/b010-news.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/b010-news.html</guid>
+      <pubDate>Tue, 24 Mar 2026 09:00:00 +0800</pubDate>
+      <category>行业动态</category>
+      <description>甲市知识产权运营中心于2026年3月24日发布消息，介绍了相关工作进展与量化结果。年度完成专利导航服务 260 家次。促成专利许可交易 74 笔。许可金额合计 3100 万元。</description>
+    </item>
+    <item>
+      <title>关于开展2026年工业设计创新中心认定申报的通知</title>
+      <link>https://media-c.example/articles/a024-policy.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/a024-policy.html</guid>
+      <pubDate>Thu, 02 Apr 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市工业和信息化局于2026年4月2日发布通知，明确了申报条件、资金标准与报送截止时间。项目数量门槛：近 2 年不少于 10 项。人员门槛：专职设计人员不少于 15 人。补助标准：不超过 50 万元一次性建设补助。申报截止日期：2026-05-12。</description>
+    </item>
+    <item>
+      <title>甲市企业合规体检服务覆盖情况更新</title>
+      <link>https://media-c.example/articles/b011-news.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/b011-news.html</guid>
+      <pubDate>Fri, 24 Apr 2026 09:00:00 +0800</pubDate>
+      <category>行业动态</category>
+      <description>甲市企业合规服务中心于2026年4月24日发布消息，介绍了相关工作进展与量化结果。累计完成合规体检 1450 家次。高风险问题整改完成率 92%。新增环保与数据合规两个专项模块。</description>
+    </item>
+    <item>
+      <title>关于开展2026年中小企业上云用数赋智补贴申报的通知</title>
+      <link>https://media-c.example/articles/a026-policy.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/a026-policy.html</guid>
+      <pubDate>Mon, 11 May 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市工业和信息化局于2026年5月11日发布通知，明确了申报条件、资金标准与报送截止时间。规模条件：上年度营业收入低于 1 亿元。补贴比例：上云服务费用的 50%，上限 5 万元。运行期要求：稳定运行不少于 3 个月。申报截止日期：2026-06-05。</description>
+    </item>
+    <item>
+      <title>甲市专用设备制造商协作配套效率提升</title>
+      <link>https://media-c.example/articles/b012-news.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/b012-news.html</guid>
+      <pubDate>Fri, 29 May 2026 09:00:00 +0800</pubDate>
+      <category>行业动态</category>
+      <description>甲市装备制造行业协会于2026年5月29日发布消息，介绍了相关工作进展与量化结果。平均交付周期缩短 11 天。联合排产线上化率提升至 78%。涉及 23 家配套企业。</description>
+    </item>
+    <item>
+      <title>关于组织申报2026年度节能降碳技术改造专项的通知</title>
+      <link>https://media-c.example/articles/a025-policy.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/a025-policy.html</guid>
+      <pubDate>Tue, 30 Jun 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市产业促进局于2026年6月30日发布通知，明确了申报条件、资金标准与报送截止时间。节能效果门槛：单位产品能耗下降不低于 8%。补助比例：设备投资额的 30%，上限 60 万元。前置条件：已开展节能诊断。申报截止日期：2026-08-28。</description>
+    </item>
+    <item>
+      <title>关于开展2026年度公共技术服务平台补助申报的通知</title>
+      <link>https://media-c.example/articles/a029-policy.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/a029-policy.html</guid>
+      <pubDate>Thu, 02 Jul 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市产业促进局于2026年7月2日发布通知，明确了申报条件、资金标准与报送截止时间。服务量要求：上年度不少于 200 家次。补助比例：服务成本核算的 50%，上限 70 万元。建成时长要求：对外服务满 1 年。申报截止日期：2026-08-06（按工作日推算）。</description>
+    </item>
+    <item>
+      <title>关于2026年度产业链龙头企业协同配套项目申报的通知</title>
+      <link>https://media-c.example/articles/a023-policy.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/a023-policy.html</guid>
+      <pubDate>Tue, 21 Jul 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市产业促进局于2026年7月21日发布通知，明确了申报条件、资金标准与报送截止时间。联合申报要求：龙头企业与配套中小企业联合申报。协议要求：供货协议不少于 2 年。奖励标准：按首年采购额 10%，上限 80 万元。申报截止日期：2026-08-20。</description>
+    </item>
+    <item>
+      <title>甲市绿色算力产业园区完成首批服务器搬迁</title>
+      <link>https://media-c.example/articles/b013-news.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/b013-news.html</guid>
+      <pubDate>Thu, 23 Jul 2026 09:00:00 +0800</pubDate>
+      <category>行业动态</category>
+      <description>甲市绿色算力产业促进会于2026年7月23日发布消息，介绍了相关工作进展与量化结果。首批搬迁服务器 420 台。PUE 指标由 1.48 降至 1.21。使用本地绿电比例达到 35%。</description>
+    </item>
+    <item>
+      <title>关于开展2026年技能大师工作室建设项目申报的通知</title>
+      <link>https://media-c.example/articles/a021-policy.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/a021-policy.html</guid>
+      <pubDate>Tue, 04 Aug 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市产业促进局于2026年8月4日发布通知，明确了申报条件、资金标准与报送截止时间。补助标准：国家级 50 万元，省级 20 万元。带教师傅要求：具备高级技师职业资格。培养人数要求：近 3 年不少于 20 人。申报截止日期：2026-09-03。</description>
+    </item>
+    <item>
+      <title>关于组织申报2026年度电子商务示范企业认定工作的通知</title>
+      <link>https://media-c.example/articles/a028-policy.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/a028-policy.html</guid>
+      <pubDate>Wed, 19 Aug 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市工业和信息化局于2026年8月19日发布通知，明确了申报条件、资金标准与报送截止时间。交易额门槛：上一年度线上交易额不低于 2000 万元。团队要求：专职运营不少于 5 人。奖励标准：一次性 15 万元，3 年内不重复。申报截止日期：2026-09-18。</description>
+    </item>
+    <item>
+      <title>甲市制造业单项冠军培育企业名单公示，共 18 家</title>
+      <link>https://media-c.example/articles/v-g10-public.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/v-g10-public.html</guid>
+      <pubDate>Fri, 21 Aug 2026 09:00:00 +0800</pubDate>
+      <category>转载改写</category>
+      <description>甲市工业和信息化局于2026年8月21日发布转载改写内容，原文链接状态为correct。转载自原始文章 d003。改写要点：标题增加「共 18 家」数据点；正文段落合并；公示期结束日改写为绝对日期的另一种写法。</description>
+    </item>
+    <item>
+      <title>甲市工业设计产业设计成果转化会举办</title>
+      <link>https://media-c.example/articles/b014-news.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/b014-news.html</guid>
+      <pubDate>Fri, 28 Aug 2026 09:00:00 +0800</pubDate>
+      <category>行业动态</category>
+      <description>甲市工业设计协会于2026年8月28日发布消息，介绍了相关工作进展与量化结果。现场达成设计授权意向 18 项。12 家制造企业与 9 家设计机构参与。意向金额合计 2400 万元。</description>
+    </item>
+    <item>
+      <title>关于2026年度产业园区智慧化改造项目申报的通知</title>
+      <link>https://media-c.example/articles/a030-policy.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/a030-policy.html</guid>
+      <pubDate>Wed, 09 Sep 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市工业和信息化局于2026年9月9日发布通知，明确了申报条件、资金标准与报送截止时间。入驻规模要求：园区入驻企业不少于 50 家。支持比例：改造投资额的 40%，上限 300 万元。前置条件：总体方案须通过专家论证。申报截止日期：2026-10-14。</description>
+    </item>
+    <item>
+      <title>甲市跨境电商产业服务联盟启动2026年度会员增补</title>
+      <link>https://media-c.example/articles/b009-news.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/b009-news.html</guid>
+      <pubDate>Thu, 08 Oct 2026 09:00:00 +0800</pubDate>
+      <category>行业动态</category>
+      <description>甲市跨境电商产业服务联盟于2026年10月8日发布消息，介绍了相关工作进展与量化结果。会员增补窗口自即日起开放。新增 3 项海外仓与合规服务。首批面向 40 家产业链配套企业。</description>
+    </item>
+    <item>
+      <title>跨境电商产业服务联盟启动年度会员增补，首批面向 40 家配套企业</title>
+      <link>https://media-c.example/articles/v-g05-public.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/v-g05-public.html</guid>
+      <pubDate>Thu, 08 Oct 2026 09:00:00 +0800</pubDate>
+      <category>转载改写</category>
+      <description>甲市跨境电商产业服务联盟于2026年10月8日发布转载改写内容，原文链接状态为correct。转载自原始文章 b009。改写要点：标题增加名额信息；正文压缩为三句；去去掉「本次」「首批」之外的重复限定。</description>
+    </item>
+    <item>
+      <title>甲市工业信息安全服务能力建设阶段性评估完成</title>
+      <link>https://media-c.example/articles/b015-news.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/b015-news.html</guid>
+      <pubDate>Thu, 22 Oct 2026 09:00:00 +0800</pubDate>
+      <category>行业动态</category>
+      <description>甲市工业信息安全联盟于2026年10月22日发布消息，介绍了相关工作进展与量化结果。参评服务商 19 家。综合评分优秀等级 6 家、良好等级 9 家。覆盖 4 类工业网络场景。</description>
+    </item>
+    <item>
+      <title>2026年甲市企业合规服务开放日活动通知</title>
+      <link>https://media-c.example/articles/c010-event.html</link>
+      <guid isPermaLink="true">https://media-c.example/articles/c010-event.html</guid>
+      <pubDate>Wed, 04 Nov 2026 09:00:00 +0800</pubDate>
+      <category>活动通知</category>
+      <description>甲市企业合规服务中心于2026年11月4日发布活动通知，说明了活动时间、参与方式与参与要求。活动时间：2026年11月26日 上午 9:30 至下午 4:00。地点：甲市企业服务大厅 A 区。设置 5 个咨询工位与 1 个自助查询区。提供 40 个免费咨询名额。</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,49 @@
+# command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe -m pytest tests/ -v --no-header -p no:cacheprovider
+# exit_code: 0
+# generated_at: 2026-11-30T23:12:56
+============================= test session starts =============================
+collecting ... collected 36 items
+
+tests/test_delivery.py::test_annotations_exactly_60 PASSED               [  2%]
+tests/test_delivery.py::test_annotations_pass_json_schema PASSED         [  5%]
+tests/test_delivery.py::test_edge_cases_pass_json_schema PASSED          [  8%]
+tests/test_delivery.py::test_category_distribution PASSED                [ 11%]
+tests/test_delivery.py::test_all_urls_use_example_reserved_domain PASSED [ 13%]
+tests/test_delivery.py::test_source_site_endpoints_exist[source-1] PASSED [ 16%]
+tests/test_delivery.py::test_source_site_endpoints_exist[source-2] PASSED [ 19%]
+tests/test_delivery.py::test_source_site_endpoints_exist[source-3] PASSED [ 22%]
+tests/test_delivery.py::test_source_has_pagination_pages[source-1] PASSED [ 25%]
+tests/test_delivery.py::test_source_has_pagination_pages[source-2] PASSED [ 27%]
+tests/test_delivery.py::test_source_has_pagination_pages[source-3] PASSED [ 30%]
+tests/test_delivery.py::test_robots_txt_has_disallow_paths[source-1] PASSED [ 33%]
+tests/test_delivery.py::test_robots_txt_has_disallow_paths[source-2] PASSED [ 36%]
+tests/test_delivery.py::test_robots_txt_has_disallow_paths[source-3] PASSED [ 38%]
+tests/test_delivery.py::test_feed_is_wellformed_xml_with_items[source-1] PASSED [ 41%]
+tests/test_delivery.py::test_feed_is_wellformed_xml_with_items[source-2] PASSED [ 44%]
+tests/test_delivery.py::test_feed_is_wellformed_xml_with_items[source-3] PASSED [ 47%]
+tests/test_delivery.py::test_compose_declares_three_services_with_expected_ports PASSED [ 50%]
+tests/test_delivery.py::test_compose_lint_script_passes PASSED           [ 52%]
+tests/test_delivery.py::test_review_log_covers_at_least_20_percent PASSED [ 55%]
+tests/test_delivery.py::test_review_date_agreement_rate PASSED           [ 58%]
+tests/test_delivery.py::test_review_rate_script_passes PASSED            [ 61%]
+tests/test_delivery.py::test_pii_scan_finds_nothing PASSED               [ 63%]
+tests/test_delivery.py::test_pii_scanner_negative_control_is_sensitive PASSED [ 66%]
+tests/test_delivery.py::test_ten_repost_groups_each_with_one_variant PASSED [ 69%]
+tests/test_delivery.py::test_three_broken_link_pages_with_distinct_fault_types PASSED [ 72%]
+tests/test_delivery.py::test_broken_link_targets_are_indeed_wrong PASSED [ 75%]
+tests/test_delivery.py::test_six_pdf_attachments_with_scanned_and_encrypted PASSED [ 77%]
+tests/test_delivery.py::test_scanned_pdf_has_no_text_layer PASSED        [ 80%]
+tests/test_delivery.py::test_encrypted_pdf_rejects_wrong_password PASSED [ 83%]
+tests/test_delivery.py::test_deadline_relative_and_workday_recompute PASSED [ 86%]
+tests/test_delivery.py::test_amount_caps_convert_wan_to_cent PASSED      [ 88%]
+tests/test_delivery.py::test_every_article_html_contains_its_golden_text PASSED [ 91%]
+tests/test_delivery.py::test_policy_notices_have_conditions_and_amount_rules PASSED [ 94%]
+tests/test_delivery.py::test_announcements_use_obviously_fake_contact_channels PASSED [ 97%]
+tests/test_delivery.py::test_local_source_check_passes_end_to_end PASSED [100%]
+
+============================= 36 passed in 2.95s ==============================
+--- stderr ---
+C:\Users\Administrator\.venvs\hf-bgm\Lib\site-packages\pytest_asyncio\plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))

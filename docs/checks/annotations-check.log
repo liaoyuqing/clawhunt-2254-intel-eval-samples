@@ -1,0 +1,25 @@
+# command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/validate_annotations.py
+# exit_code: 0
+# generated_at: 2026-11-30T23:12:50
+schema: annotation.schema.json (draft 2020-12)
+schema: edge_case.schema.json (draft 2020-12)
+  check annotations_count_is_60                      PASS
+  check ids_unique                                   PASS
+  check category_distribution_30_15_10_5             PASS
+  check article_html_exists_for_every_annotation     PASS
+  check golden_text_matches_rendered_html            PASS
+  check deadline_type_recomputable                   PASS
+  check amount_caps_consistent_and_present           PASS
+  check summary_covers_key_points                    PASS
+  check repost_groups_count_10                       PASS
+  check edge_repost_variants_10                      PASS
+  check edge_broken_link_pages_3                     PASS
+  check edge_original_ids_resolve                    PASS
+  check site_endpoints_present                       PASS
+  check attachments_total_6                          PASS
+  check attachment_files_present                     PASS
+  check all_domains_use_example_reserved             PASS
+annotations=60 schema_valid=60 errors=0
+edge_cases=13 edge_schema_valid=13
+category_distribution={"announcement": 5, "event_notice": 10, "industry_news": 15, "policy_notice": 30}
+validation_result=PASS

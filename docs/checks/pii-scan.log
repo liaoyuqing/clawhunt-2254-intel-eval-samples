@@ -1,0 +1,11 @@
+# command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/scan_pii.py
+# exit_code: 0
+# generated_at: 2026-11-30T23:12:51
+scan_repo=E:\AI接单\Clawhunt-2\delivery\work\2254\repo
+scanned_files=149 scanned_bytes=1172277
+pdf_files=6 pdf_text_layers_extracted=5
+mobile_pattern=(?<![0-9])1[3-9][0-9]{9}(?![0-9])
+email_pattern=(?<![A-Za-z0-9._%+-])[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+[.][A-Za-z]{2,}(?![A-Za-z0-9.-])
+allowed_email_domains=example.invalid,example.com,example.org,example.net
+hits=0
+pii_scan_result=PASS (no real-format phone or email found)

@@ -1,0 +1,37 @@
+/* 虚构评测站点样式，无外部字体与外链资源 */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; color: #222; background: #f7f7f7; }
+.site-header { background: #1f4e79; color: #fff; padding: 16px 24px; }
+.brand { font-size: 22px; font-weight: bold; }
+.brand-sub { font-size: 12px; opacity: .85; margin-top: 4px; }
+.nav { background: #e9eef4; padding: 10px 24px; }
+.nav a { margin-right: 16px; color: #1f4e79; text-decoration: none; font-size: 14px; }
+main { max-width: 960px; margin: 20px auto; padding: 0 16px; }
+.home .notice { background: #fff; border-left: 4px solid #c0504d; padding: 12px 16px; }
+.list-table { width: 100%; border-collapse: collapse; background: #fff; }
+.list-table th, .list-table td { border: 1px solid #ddd; padding: 8px; font-size: 14px; text-align: left; }
+.list-table th { background: #e9eef4; }
+.c-date { width: 110px; color: #666; }
+.c-org { width: 220px; color: #444; }
+.tag { display: inline-block; padding: 1px 6px; border-radius: 3px; font-size: 12px; color: #fff; }
+.cat-policy { background: #c0504d; } .cat-industry { background: #1f4e79; }
+.cat-event { background: #4f8a10; } .cat-announcement { background: #8064a2; }
+.pager { margin: 16px 0; display: flex; gap: 12px; }
+.pager a { color: #1f4e79; }
+.article { background: #fff; padding: 20px 24px; }
+.article-title { font-size: 22px; line-height: 1.5; margin: 0 0 12px; }
+.article-summary { background: #f2f6fa; padding: 10px 12px; color: #444; font-size: 14px; }
+.article-meta { border-collapse: collapse; margin: 12px 0 20px; width: 100%; }
+.article-meta th, .article-meta td { border: 1px solid #e3e3e3; padding: 6px 10px; font-size: 13px; text-align: left; }
+.article-meta th { width: 110px; background: #f7f7f7; }
+.article-body p { line-height: 1.9; font-size: 15px; }
+.keypoints, .attachments { border-top: 2px solid #e9eef4; margin-top: 18px; padding-top: 10px; }
+.att-kind { font-size: 12px; color: #fff; background: #666; padding: 1px 6px; border-radius: 3px; }
+.att-desc { font-size: 13px; color: #666; }
+.broken-link .warn { color: #c0504d; font-size: 14px; }
+.broken-link .note, .origin-link .note { color: #777; font-size: 13px; }
+.site-footer { text-align: center; color: #888; font-size: 12px; padding: 20px; }
+.theme-association .site-header { background: #4f8a10; }
+.theme-media .site-header { background: #7f3f00; }
+.theme-association .nav { background: #eef5e4; }
+.theme-media .nav { background: #f7efe6; }

@@ -1,0 +1,13 @@
+# command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/scan_pii.py --self-test
+# exit_code: 0
+# generated_at: 2026-11-30T23:12:50
+self_test (negative control):
+  mobile_real_format   detected=True  kind=mobile
+  email_real_format    detected=True  kind=email
+  mobile_embedded      detected=True  kind=mobile
+  email_embedded       detected=True  kind=email
+  landline_with_area   detected=True  kind=landline
+  phone_obvious_fake   detected=False (expected False)
+  email_reserved_domain detected=False (expected False)
+  money_in_cent        detected=False (expected False)
+self_test_result=PASS

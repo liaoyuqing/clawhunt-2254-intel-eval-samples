@@ -1,0 +1,54 @@
+services:
+  source-1:
+    build:
+      context: ./sources/source-1
+      dockerfile: Dockerfile
+    image: clawhunt-2254/source-1:local
+    container_name: clawhunt2254-source-1
+    ports:
+      - "8081:80"
+    volumes:
+      - ./sources/source-1/site:/usr/share/nginx/html:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O- http://127.0.0.1/robots.txt >/dev/null 2>&1 || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+
+  source-2:
+    build:
+      context: ./sources/source-2
+      dockerfile: Dockerfile
+    image: clawhunt-2254/source-2:local
+    container_name: clawhunt2254-source-2
+    ports:
+      - "8082:80"
+    volumes:
+      - "./sources/source-2/site:/usr/share/nginx/html:ro"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O- http://127.0.0.1/robots.txt >/dev/null 2>&1 || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+
+  source-3:
+    build:
+      context: ./sources/source-3
+      dockerfile: Dockerfile
+    image: clawhunt-2254/source-3:local
+    container_name: clawhunt2254-source-3
+    ports:
+      - "8083:80"
+    volumes:
+      - ./sources/source-3/site:/usr/share/nginx/html:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O- http://127.0.0.1/robots.txt >/dev/null 2>&1 || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 5s

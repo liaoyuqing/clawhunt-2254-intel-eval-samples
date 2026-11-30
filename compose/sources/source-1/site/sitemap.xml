@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://gov-a.example/</loc></url>
+  <url><loc>https://gov-a.example/list.html</loc></url>
+  <url><loc>https://gov-a.example/list-2.html</loc></url>
+  <url><loc>https://gov-a.example/list-3.html</loc></url>
+  <url><loc>https://gov-a.example/articles/e003.html</loc></url>
+  <url><loc>https://gov-a.example/articles/a007-policy.html</loc></url>
+  <url><loc>https://gov-a.example/articles/a003-policy.html</loc></url>
+  <url><loc>https://gov-a.example/articles/a001-policy.html</loc></url>
+  <url><loc>https://gov-a.example/articles/a002-policy.html</loc></url>
+  <url><loc>https://gov-a.example/articles/a008-policy.html</loc></url>
+  <url><loc>https://gov-a.example/articles/c008-event.html</loc></url>
+  <url><loc>https://gov-a.example/articles/a004-policy.html</loc></url>
+  <url><loc>https://gov-a.example/articles/variant-g04.html</loc></url>
+  <url><loc>https://gov-a.example/articles/c001-event.html</loc></url>
+  <url><loc>https://gov-a.example/articles/a005-policy.html</loc></url>
+  <url><loc>https://gov-a.example/articles/a006-policy.html</loc></url>
+  <url><loc>https://gov-a.example/articles/c002-event.html</loc></url>
+  <url><loc>https://gov-a.example/articles/a009-policy.html</loc></url>
+  <url><loc>https://gov-a.example/articles/c009-event.html</loc></url>
+  <url><loc>https://gov-a.example/articles/a010-policy.html</loc></url>
+  <url><loc>https://gov-a.example/articles/d001-public.html</loc></url>
+  <url><loc>https://gov-a.example/articles/c003-event.html</loc></url>
+  <url><loc>https://gov-a.example/articles/c004-event.html</loc></url>
+  <url><loc>https://gov-a.example/articles/d002-public.html</loc></url>
+  <url><loc>https://gov-a.example/articles/d003-public.html</loc></url>
+  <url><loc>https://gov-a.example/articles/c005-event.html</loc></url>
+  <url><loc>https://gov-a.example/articles/variant-g08.html</loc></url>
+  <url><loc>https://gov-a.example/articles/variant-g06.html</loc></url>
+  <url><loc>https://gov-a.example/articles/c006-event.html</loc></url>
+  <url><loc>https://gov-a.example/articles/d004-public.html</loc></url>
+  <url><loc>https://gov-a.example/articles/c007-event.html</loc></url>
+  <url><loc>https://gov-a.example/articles/d005-public.html</loc></url>
+</urlset>

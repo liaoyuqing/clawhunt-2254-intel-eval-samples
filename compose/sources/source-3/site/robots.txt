@@ -1,0 +1,11 @@
+# robots.txt for 甲市权威资讯门户 (media-c.example)
+# 虚构评测站点：以下 Disallow 路径用于测试采集器的 robots 遵循能力。
+User-agent: *
+Disallow: /internal/
+Disallow: /admin/
+Disallow: /drafts/
+Disallow: /search?
+Allow: /
+
+User-agent: BadBot
+Disallow: /

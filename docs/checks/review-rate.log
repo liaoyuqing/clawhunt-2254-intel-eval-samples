@@ -1,0 +1,33 @@
+# command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/review_rate.py --write
+# exit_code: 0
+# generated_at: 2026-11-30T23:12:50
+second_review_scope=20/60 articles
+coverage=20/60=33.3%
+deadline_agreement_scope=10 (reviewed articles that carry a deadline)
+date_agreement=10/10=100.0%
+no_deadline_agreement=10/10=100.0% (both reviewers found no deadline)
+overall_field_agreement=20/20=100.0%
+coverage_threshold=20.0% date_agreement_threshold=95.0%
+  d001   source-1  announcement   first=2026-06-18   second=2026-06-18   match=yes
+  d002   source-1  announcement   first=2026-07-30   second=2026-07-30   match=yes
+  d003   source-1  announcement   first=2026-08-27   second=2026-08-27   match=yes
+  d004   source-1  announcement   first=2026-10-01   second=2026-10-01   match=yes
+  d005   source-1  announcement   first=2026-11-05   second=2026-11-05   match=yes
+  c002   source-1  event_notice   first=-            second=-            match=yes
+  c004   source-1  event_notice   first=-            second=-            match=yes
+  c007   source-1  event_notice   first=-            second=-            match=yes
+  c008   source-1  event_notice   first=-            second=-            match=yes
+  c010   source-3  event_notice   first=-            second=-            match=yes
+  b002   source-2  industry_news  first=-            second=-            match=yes
+  b007   source-2  industry_news  first=-            second=-            match=yes
+  b010   source-3  industry_news  first=-            second=-            match=yes
+  b012   source-3  industry_news  first=-            second=-            match=yes
+  b013   source-3  industry_news  first=-            second=-            match=yes
+  a007   source-1  policy_notice  first=2026-03-23   second=2026-03-23   match=yes
+  a011   source-2  policy_notice  first=2026-05-06   second=2026-05-06   match=yes
+  a018   source-2  policy_notice  first=2026-07-22   second=2026-07-22   match=yes
+  a019   source-2  policy_notice  first=2026-08-02   second=2026-08-02   match=yes
+  a024   source-3  policy_notice  first=2026-05-12   second=2026-05-12   match=yes
+wrote docs\review\review-log.csv (20 rows)
+review_requirements=coverage>=20.0% date_agreement>=95.0%
+review_result=PASS

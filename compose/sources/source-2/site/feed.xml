@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>甲市产业协会联合门户（虚构来源）资讯 RSS</title>
+    <link>https://assoc-b.example/</link>
+    <atom:link href="https://assoc-b.example/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>虚构的行业协会样式来源。全部内容为虚构测试数据，仅用于评测。</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Tue, 01 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <item>
+      <title>关于组织申报2026年度工程技术研究中心认定工作的通知</title>
+      <link>https://assoc-b.example/articles/a013-policy.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/a013-policy.html</guid>
+      <pubDate>Thu, 15 Jan 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市产业促进局于2026年1月15日发布通知，明确了申报条件、资金标准与报送截止时间。人员门槛：专职研发人员不少于 20 人。研发投入门槛：上年度不低于 500 万元。补助标准：首次认定 100 万元，分两期拨付。申报截止日期：2026-03-31。</description>
+    </item>
+    <item>
+      <title>关于组织申报2026年度新材料首批次应用保险补偿资金的通知</title>
+      <link>https://assoc-b.example/articles/a020-policy.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/a020-policy.html</guid>
+      <pubDate>Thu, 29 Jan 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市工业和信息化局于2026年1月29日发布通知，明确了申报条件、资金标准与报送截止时间。补偿标准：材料货值 20%，单家年度上限 200 万元。目录要求：材料须列入首批次应用保险目录。付款条件：已支付合同首款 30%。申报截止日期：2026-04-08。</description>
+    </item>
+    <item>
+      <title>新材料首批次应用保险补偿资金开始申报</title>
+      <link>https://assoc-b.example/articles/v-g03-public.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/v-g03-public.html</guid>
+      <pubDate>Thu, 29 Jan 2026 09:00:00 +0800</pubDate>
+      <category>转载改写</category>
+      <description>甲市工业和信息化局于2026年1月29日发布转载改写内容，原文链接状态为correct。转载自原始文章 a020。改写要点：标题去掉「关于组织申报」公文前缀；条件条款由分行列举改为一句话并列；金额上限表述保留但换序；新增「申报于 1 月 29 日启动」的时间背景。</description>
+    </item>
+    <item>
+      <title>【转载改编】甲市启动工业领域碳达峰试点示范申报</title>
+      <link>https://assoc-b.example/articles/v-g01-public.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/v-g01-public.html</guid>
+      <pubDate>Fri, 06 Feb 2026 09:00:00 +0800</pubDate>
+      <category>转载改写</category>
+      <description>甲市产业促进局于2026年2月6日发布转载改写内容，原文链接状态为correct。转载自原始文章 a007。改写要点：标题改写并加转载标记；段落顺序调整：条件段前置；金额措辞由「最高」改为「不超过…最高」的复述表述；截止日期同时给出相对与绝对两种写法。</description>
+    </item>
+    <item>
+      <title>关于发布2026年度知识产权质押融资奖补申报指南的通知</title>
+      <link>https://assoc-b.example/articles/a017-policy.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/a017-policy.html</guid>
+      <pubDate>Fri, 27 Feb 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市产业促进局于2026年2月27日发布通知，明确了申报条件、资金标准与报送截止时间。奖补标准：按融资额度 1%，单家最高 20 万元。质押物范围：有效专利权或商标权。申报截止日期：2026-04-03。排他条款：同一笔融资不重复享受贴息。</description>
+    </item>
+    <item>
+      <title>关于开展2026年重点实验室（工程）备案申报的通知</title>
+      <link>https://assoc-b.example/articles/a014-policy.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/a014-policy.html</guid>
+      <pubDate>Thu, 05 Mar 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市工业和信息化局于2026年3月5日发布通知，明确了申报条件、资金标准与报送截止时间。申报领域：先进制造、新材料、生物医药、新一代信息技术。设备门槛：不少于 300 万元。补助标准：每年最高 60 万元，连续支持不超过 3 年。申报截止日期：2026-04-04。</description>
+    </item>
+    <item>
+      <title>甲市精密制造园区完成新一轮产线智能化改造</title>
+      <link>https://assoc-b.example/articles/b001-news.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/b001-news.html</guid>
+      <pubDate>Fri, 06 Mar 2026 09:00:00 +0800</pubDate>
+      <category>行业动态</category>
+      <description>甲市精密制造产业促进会于2026年3月6日发布消息，介绍了相关工作进展与量化结果。改造覆盖 3 条总装线与 2 条检测线。改造后单件平均工时下降 18%。项目由 6 家园区企业与 2 家系统服务商联合实施。改造于 2026 年 2 月底进入试运行阶段。</description>
+    </item>
+    <item>
+      <title>甲市新能源装备产业链季度运行情况发布</title>
+      <link>https://assoc-b.example/articles/b002-news.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/b002-news.html</guid>
+      <pubDate>Tue, 17 Mar 2026 09:00:00 +0800</pubDate>
+      <category>行业动态</category>
+      <description>甲市新能源装备产业促进会于2026年3月17日发布消息，介绍了相关工作进展与量化结果。季度产值同比增长 12.6%。省内配套企业采购额占比升至 41%。动力电池壳体环节新投产 2 条产线。</description>
+    </item>
+    <item>
+      <title>产业链供需匹配会将按 6 条重点产业链分专场</title>
+      <link>https://assoc-b.example/articles/v-g09-public.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/v-g09-public.html</guid>
+      <pubDate>Mon, 30 Mar 2026 09:00:00 +0800</pubDate>
+      <category>转载改写</category>
+      <description>甲市产业促进局于2026年3月30日发布转载改写内容，原文链接状态为correct。转载自原始文章 c008。改写要点：标题精简为信息点式；省略「需提前提交」的解释性从句；保留会议日期但去掉截止语境。</description>
+    </item>
+    <item>
+      <title>甲市食品与医疗器械行业共享检测平台完成扩建</title>
+      <link>https://assoc-b.example/articles/b003-news.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/b003-news.html</guid>
+      <pubDate>Fri, 10 Apr 2026 09:00:00 +0800</pubDate>
+      <category>行业动态</category>
+      <description>甲市食品与医疗器械行业协会于2026年4月10日发布消息，介绍了相关工作进展与量化结果。扩建后年检测能力提升至 12 万批次。新增食品中农残与过敏原检测能力。面向会员企业检测服务减免 20%。</description>
+    </item>
+    <item>
+      <title>关于开展2026年中小企业数字化转型试点城市申报的通知</title>
+      <link>https://assoc-b.example/articles/a011-policy.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/a011-policy.html</guid>
+      <pubDate>Wed, 15 Apr 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市产业促进局于2026年4月15日发布通知，明确了申报条件、资金标准与报送截止时间。申报主体：区（县）产业主管部门或园区管理机构。企业基数要求：不少于 100 家。支持标准：不高于 500 万元的中央切块资金。申报截止日期：2026-05-06（按工作日推算）。</description>
+    </item>
+    <item>
+      <title>关于组织申报2026年度现代服务业发展引导资金的通知</title>
+      <link>https://assoc-b.example/articles/a015-policy.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/a015-policy.html</guid>
+      <pubDate>Thu, 30 Apr 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市科学技术局于2026年4月30日发布通知，明确了申报条件、资金标准与报送截止时间。支持对象：生产性服务业、软件信息服务业、商贸物流服务。支持比例：实际投资额 20%，上限 60 万元。累计上限：企业年度合计不超过 120 万元。申报截止日期：2026-06-19。</description>
+    </item>
+    <item>
+      <title>中小企业数字化转型培训季开始报名，首期 5 月 15 日开放通道</title>
+      <link>https://assoc-b.example/articles/v-g07-public.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/v-g07-public.html</guid>
+      <pubDate>Thu, 07 May 2026 09:00:00 +0800</pubDate>
+      <category>转载改写</category>
+      <description>甲市中小企业发展促进会于2026年5月7日发布转载改写内容，原文链接状态为correct。转载自原始文章 c002。改写要点：标题由「活动安排」改为「开始报名」；首句加入「已经确定」的转述口吻；段落合并。</description>
+    </item>
+    <item>
+      <title>甲市生物医药产业园新版招商指引发布</title>
+      <link>https://assoc-b.example/articles/b004-news.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/b004-news.html</guid>
+      <pubDate>Fri, 15 May 2026 09:00:00 +0800</pubDate>
+      <category>行业动态</category>
+      <description>甲市生物医药产业促进会于2026年5月15日发布消息，介绍了相关工作进展与量化结果。新版指引覆盖 4 个标准化厂房区块。新引进项目设备购置可申请分段补助。指引设置 5 类人才专项服务条款。</description>
+    </item>
+    <item>
+      <title>关于开展2026年商贸流通企业降本增效专项申报的通知</title>
+      <link>https://assoc-b.example/articles/a016-policy.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/a016-policy.html</guid>
+      <pubDate>Tue, 26 May 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市工业和信息化局于2026年5月26日发布通知，明确了申报条件、资金标准与报送截止时间。补助比例：不超过实际费用的 50%，单家上限 10 万元。信用要求：近 1 年无重大违法记录。申报截止日期：2026-06-15。申报材料：降本增效方案与费用明细表。</description>
+    </item>
+    <item>
+      <title>甲市装备制造企业数字化改造二期项目集中签约</title>
+      <link>https://assoc-b.example/articles/b005-news.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/b005-news.html</guid>
+      <pubDate>Thu, 04 Jun 2026 09:00:00 +0800</pubDate>
+      <category>行业动态</category>
+      <description>甲市装备制造行业协会于2026年6月4日发布消息，介绍了相关工作进展与量化结果。集中签约项目 14 个。涉及投资额 9.6 亿元。改造重点为生产排程与质量追溯系统。</description>
+    </item>
+    <item>
+      <title>关于2026年度创新创业大赛项目入库申报的通知</title>
+      <link>https://assoc-b.example/articles/a012-policy.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/a012-policy.html</guid>
+      <pubDate>Wed, 17 Jun 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市工业和信息化局于2026年6月17日发布通知，明确了申报条件、资金标准与报送截止时间。入库对象：甲市企业全职员工负责的项目。材料要求：商业计划书与路演材料。申报截止日期：2026-07-12。本通知不设固定奖补。</description>
+    </item>
+    <item>
+      <title>关于组织申报2026年度标准化战略专项资金的通知</title>
+      <link>https://assoc-b.example/articles/a018-policy.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/a018-policy.html</guid>
+      <pubDate>Wed, 24 Jun 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市工业和信息化局于2026年6月24日发布通知，明确了申报条件、资金标准与报送截止时间。奖励标准：主导国际标准 60 万元，参与国家或行业标准 30 万元。申报条件：标准须已进入立项或报批阶段。申报截止日期：2026-07-22（按工作日推算）。申报主体：企业、行业协会或科研机构。</description>
+    </item>
+    <item>
+      <title>甲市工业软件企业营收增速高于制造业整体水平</title>
+      <link>https://assoc-b.example/articles/b006-news.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/b006-news.html</guid>
+      <pubDate>Tue, 07 Jul 2026 09:00:00 +0800</pubDate>
+      <category>行业动态</category>
+      <description>甲市工业软件产业促进会于2026年7月7日发布消息，介绍了相关工作进展与量化结果。上半年行业营收同比增长 23.5%。研发投入强度为 18.2%。中小企业客户数量占比首次超过六成。</description>
+    </item>
+    <item>
+      <title>关于开展2026年度质量提升标杆企业遴选申报的通知</title>
+      <link>https://assoc-b.example/articles/a019-policy.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/a019-policy.html</guid>
+      <pubDate>Wed, 08 Jul 2026 09:00:00 +0800</pubDate>
+      <category>政策通知</category>
+      <description>甲市产业促进局于2026年7月8日发布通知，明确了申报条件、资金标准与报送截止时间。遴选条件：连续经营满 3 年、无较大及以上质量事故。奖励标准：不超过 30 万元一次性奖励。申报截止日期：2026-08-02。申报材料：质量追溯体系说明与近 2 年质量记录。</description>
+    </item>
+    <item>
+      <title>甲市新材料产业联盟发布首批次应用推荐目录</title>
+      <link>https://assoc-b.example/articles/b007-news.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/b007-news.html</guid>
+      <pubDate>Thu, 13 Aug 2026 09:00:00 +0800</pubDate>
+      <category>行业动态</category>
+      <description>甲市新材料产业联盟于2026年8月13日发布消息，介绍了相关工作进展与量化结果。首批推荐目录含 18 个牌号。覆盖碳纤维复材、高温合金与特种涂层。目录有效期 2 年。</description>
+    </item>
+    <item>
+      <title>甲市中小企业公共服务平台上线新版诉求响应模块</title>
+      <link>https://assoc-b.example/articles/b008-news.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/b008-news.html</guid>
+      <pubDate>Thu, 03 Sep 2026 09:00:00 +0800</pubDate>
+      <category>行业动态</category>
+      <description>甲市中小企业发展促进会于2026年9月3日发布消息，介绍了相关工作进展与量化结果。诉求平均响应时长压缩至 1.8 个工作日。新增 6 类高频事项在线办理。支持进度节点公开查询。</description>
+    </item>
+    <item>
+      <title>跨境电商产业服务联盟会员增补说明（转载）</title>
+      <link>https://assoc-b.example/articles/e002-public.html</link>
+      <guid isPermaLink="true">https://assoc-b.example/articles/e002-public.html</guid>
+      <pubDate>Thu, 08 Oct 2026 09:00:00 +0800</pubDate>
+      <category>链接异常样例</category>
+      <description>甲市跨境电商产业服务联盟于2026年10月8日发布转载改写内容，原文链接状态为missing。原文链接状态：missing。关联原始文章：b009。</description>
+    </item>
+  </channel>
+</rss>
