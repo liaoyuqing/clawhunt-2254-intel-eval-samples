@@ -1,10 +1,13 @@
 # command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/build_pdfs.py --out .
 # exit_code: 0
-# generated_at: 2026-11-30T23:12:48
-pdfs=6
+# generated_at: 2026-12-01T00:53:23
+pdfs=5
   pdf-01 policy-apply-form-a002.pdf kind=text bytes=46110
   pdf-02 policy-guide-a009.pdf kind=text bytes=52185
   pdf-03 report-industry-b005.pdf kind=text bytes=60247
   pdf-04 public-list-d001.pdf kind=text bytes=51360
   pdf-05 scan-public-list-d003.pdf kind=scanned bytes=189264
-  pdf-06 event-guideline-c010.pdf kind=encrypted bytes=49442
+pdf_password_source=env:PDF_DECRYPT_PASSWORD
+encrypted_password_unset=1
+encrypted_rebuilt=no (kept the committed sample; set PDF_DECRYPT_PASSWORD to rebuild it)
+  encrypted_unset pdf-06

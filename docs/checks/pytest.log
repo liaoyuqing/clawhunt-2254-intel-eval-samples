@@ -1,6 +1,6 @@
 # command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe -m pytest tests/ -v --no-header -p no:cacheprovider
 # exit_code: 0
-# generated_at: 2026-11-30T23:12:56
+# generated_at: 2026-12-01T00:53:36
 ============================= test session starts =============================
 collecting ... collected 36 items
 
@@ -41,7 +41,7 @@ tests/test_delivery.py::test_policy_notices_have_conditions_and_amount_rules PAS
 tests/test_delivery.py::test_announcements_use_obviously_fake_contact_channels PASSED [ 97%]
 tests/test_delivery.py::test_local_source_check_passes_end_to_end PASSED [100%]
 
-============================= 36 passed in 2.95s ==============================
+============================= 36 passed in 3.11s ==============================
 --- stderr ---
 C:\Users\Administrator\.venvs\hf-bgm\Lib\site-packages\pytest_asyncio\plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
 The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.

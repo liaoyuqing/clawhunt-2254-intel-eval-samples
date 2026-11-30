@@ -80,6 +80,9 @@ def main():
         "compose lint", [PY, "tools/check_compose.py"], "compose-lint.log")))
     results.append(("sources_check", run_step(
         "sources http probe", [PY, "tools/check_sources.py"], "sources-check.log")))
+    results.append(("compose_up_local", run_step(
+        "compose equivalent local http probe", [PY, "tools/compose_up_local.py"],
+        "compose-up-local.log")))
     results.append(("annotations", run_step(
         "annotation schema validation", [PY, "tools/validate_annotations.py"],
         "annotations-check.log")))
@@ -102,6 +105,7 @@ def main():
     summary = []
     summary.append("# run-all summary")
     summary.append("# generated_at: %s" % datetime.datetime.now().isoformat(timespec="seconds"))
+    summary.append("# compose_up_local: equivalent local HTTP probe on the compose-declared host ports (no container engine on this host)")
     summary.append("# container_engine_available: no (docker/podman/nerdctl all missing on this host)")
     summary.append("# docker_compose_up_executed: no (no container engine; compose file only statically linted)")
     for name, rc in results:

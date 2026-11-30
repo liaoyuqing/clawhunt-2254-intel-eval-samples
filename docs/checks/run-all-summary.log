@@ -1,5 +1,6 @@
 # run-all summary
-# generated_at: 2026-11-30T23:12:56
+# generated_at: 2026-12-01T00:53:36
+# compose_up_local: equivalent local HTTP probe on the compose-declared host ports (no container engine on this host)
 # container_engine_available: no (docker/podman/nerdctl all missing on this host)
 # docker_compose_up_executed: no (no container engine; compose file only statically linted)
 build_corpus     exit=0 OK
@@ -7,6 +8,7 @@ build_pdfs       exit=0 OK
 build_schemas    exit=0 OK
 compose_lint     exit=0 OK
 sources_check    exit=0 OK
+compose_up_local exit=0 OK
 annotations      exit=0 OK
 review_rate      exit=0 OK
 pii_self_test    exit=0 OK
@@ -14,5 +16,5 @@ pii_scan         exit=0 OK
 pdf_check        exit=0 OK
 hygiene          exit=0 OK
 pytest           exit=0 OK
-checks_total=12 checks_failed=0
+checks_total=13 checks_failed=0
 result=PASS

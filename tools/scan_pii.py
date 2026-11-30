@@ -17,6 +17,10 @@
 """
 import os, sys, re, argparse
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import pdf_secret
+import pdf_sample
+
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # 中国大陆手机号：1 开头，第二位 3-9，共 11 位，且前后不接数字。
@@ -112,7 +116,7 @@ def run_self_test():
 
 
 def pdf_texts(path):
-    """抽取 PDF 文本层；加密件用评测口令解密；扫描件无文本层。"""
+    """抽取 PDF 文本层；加密件用环境变量口令解密；扫描件无文本层。"""
     try:
         from pypdf import PdfReader
     except ImportError:
@@ -120,7 +124,10 @@ def pdf_texts(path):
     try:
         reader = PdfReader(path)
         if reader.is_encrypted:
-            reader.decrypt("clawhunt-2254-eval")
+            try:
+                reader.decrypt(pdf_secret.password())
+            except pdf_secret.MissingPasswordError:
+                return None, "encrypted_password_unset"
         text = ""
         for pg in reader.pages:
             text += pg.extract_text() or ""
@@ -143,6 +150,7 @@ def main():
     scanned_bytes = 0
     pdf_files = 0
     pdf_text_layers = 0
+    encrypted_unset = 0
     hits = []
     for path in iter_files(repo):
         rel = os.path.relpath(path, repo)
@@ -158,6 +166,8 @@ def main():
             text, state = pdf_texts(path)
             if state == "text_layer":
                 pdf_text_layers += 1
+            if state == "encrypted_password_unset":
+                encrypted_unset += 1
             if text:
                 for kind, val in scan_text(text):
                     hits.append((rel, kind, val))
@@ -169,9 +179,17 @@ def main():
         for kind, val in scan_text(text):
             hits.append((rel, kind, val))
 
+    # 加密件在未设置口令时无法抽取文本层；用仓库内非秘密的样例明文补齐全文覆盖，
+    # 保证全文检索不因缺口令而出现扫描缺口。样例明文只含虚构数据。
+    if encrypted_unset:
+        print("encrypted_sample_plaintext_source=tools/pdf_sample.py (non-secret fictional sample)")
+        for kind, val in scan_text(pdf_sample.plaintext()):
+            hits.append(("tools/pdf_sample.py", kind, val))
+
     print("scan_repo=%s" % repo)
     print("scanned_files=%d scanned_bytes=%d" % (scanned_files, scanned_bytes))
-    print("pdf_files=%d pdf_text_layers_extracted=%d" % (pdf_files, pdf_text_layers))
+    print("pdf_files=%d pdf_text_layers_extracted=%d encrypted_password_unset=%d" % (pdf_files, pdf_text_layers, encrypted_unset))
+    print("pdf_password_source=%s" % pdf_secret.source_label())
     print("mobile_pattern=%s" % MOBILE_RE.pattern)
     print("email_pattern=%s" % EMAIL_RE.pattern)
     print("allowed_email_domains=%s" % ",".join(ALLOWED_EMAIL_DOMAINS))

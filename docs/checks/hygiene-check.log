@@ -1,8 +1,8 @@
 # command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/check_hygiene.py
 # exit_code: 0
-# generated_at: 2026-11-30T23:12:52
-hygiene_repo=E:\AI接单\Clawhunt-2\delivery\work\2254\repo
-scanned_text_files=143
+# generated_at: 2026-12-01T00:53:31
+hygiene_repo=E:\AI鎺ュ崟\Clawhunt-2\delivery\work\2254\repo
+scanned_text_files=147
 forbidden_word_count=5
 findings=0
 hygiene_result=PASS

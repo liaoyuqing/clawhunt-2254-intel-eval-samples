@@ -8,6 +8,8 @@ import os, sys, argparse, io
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from data_edge import ATTACHMENTS, FAKE_COMPANIES
+import pdf_secret
+import pdf_sample
 
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.units import mm
@@ -162,6 +164,7 @@ def build(out_root):
     att_dir = os.path.join(out_root, "data", "attachments")
     os.makedirs(att_dir, exist_ok=True)
     built = []
+    skipped_unset = []
     for at in ATTACHMENTS:
         path = os.path.join(att_dir, at["file"])
         title = at["title"]
@@ -172,13 +175,19 @@ def build(out_root):
             make_scanned_pdf(path, title + "（扫描件）", rows,
                              "本页为扫描图像，无文本层；企业名称均为虚构测试数据。")
         elif at["kind"] == "encrypted":
-            make_encrypted_pdf(
-                path, title,
-                ["本文件为加密 PDF，用于评测流程中附件无法直接抽取正文的场景。",
-                 "文件用途：情报简报评测样例集中的加密附件样例。",
-                 "打开口令由评测方按需分发，本仓库不记录明文口令。",
-                 "全文内容为虚构测试数据，不含任何真实机构、真实企业或真实个人信息。"],
-                "虚构评测附件 · 加密件", "clawhunt-2254-eval")
+            # 口令只从环境变量读取，仓库内不保存任何口令字面量。
+            if pdf_secret.is_set():
+                password = pdf_secret.password()
+                make_encrypted_pdf(
+                    path, title,
+                    pdf_sample.ENCRYPTED_SAMPLE_PARAS,
+                    pdf_sample.ENCRYPTED_SAMPLE_FOOTER, password)
+            else:
+                # 未设置口令时保留仓库内既有的加密件：不覆盖、不猜测、不写入口令字面量。
+                if not os.path.exists(path):
+                    raise pdf_secret.MissingPasswordError(pdf_secret.missing_reason())
+                skipped_unset.append(at["id"])
+                continue
         else:
             paras = {
                 "pdf-01": ["一、申报单位基本情况", "单位名称：____________________（虚构填报示例）",
@@ -208,7 +217,7 @@ def build(out_root):
             }[at["id"]]
             make_text_pdf(path, title, paras, "虚构评测附件 · 文本型 · 内容均为虚构")
         built.append((at["id"], at["file"], at["kind"], os.path.getsize(path)))
-    return built
+    return built, skipped_unset
 
 
 def main():
@@ -216,12 +225,23 @@ def main():
     ap.add_argument("--out", default=os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     args = ap.parse_args()
     out_root = os.path.abspath(args.out)
-    built = build(out_root)
+    try:
+        built, skipped_unset = build(out_root)
+    except pdf_secret.MissingPasswordError as exc:
+        print("build_pdfs=FAIL")
+        print("reason=%s" % exc)
+        print("hint=set the PDF_DECRYPT_PASSWORD environment variable before rebuilding the encrypted sample")
+        return 1
     print("pdfs=%d" % len(built))
     for pid, fn, kind, size in built:
         print("  %s %s kind=%s bytes=%d" % (pid, fn, kind, size))
+    print("pdf_password_source=%s" % pdf_secret.source_label())
+    if skipped_unset:
+        print("encrypted_password_unset=%d" % len(skipped_unset))
+        print("encrypted_rebuilt=no (kept the committed sample; set PDF_DECRYPT_PASSWORD to rebuild it)")
+        for pid in skipped_unset:
+            print("  encrypted_unset %s" % pid)
     return 0
-
 
 if __name__ == "__main__":
     sys.exit(main())

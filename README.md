@@ -66,6 +66,9 @@
 │   ├── review_rate.py                  复查覆盖率与一致率计算
 │   ├── scan_pii.py                     真实手机号 / 邮箱格式扫描（含反向对照）
 │   ├── check_pdfs.py                   PDF 附件属性校验
+│   ├── compose_up_local.py            compose 声明端口的等价本地 HTTP 取证
+│   ├── pdf_secret.py                  从环境变量读取 PDF 解密口令
+│   ├── pdf_sample.py                  加密样例的非秘密明文样张
 │   ├── run_all_checks.py               跑完全部检查并写日志
 │   ├── corpus.py / render.py           语料装配与 HTML 渲染
 │   └── data_*.py                       三张原始语料数据表
@@ -130,6 +133,11 @@ python tools/check_sources.py
 该脚本会真实发起 HTTP 请求，逐个断言三个来源的 `/`、`/list.html`、`/feed.xml`、
 `/robots.txt` 以及 `/list-2.html`、`/list-3.html` 全部返回 200 且内容非空。
 
+同一批端口的等价取证还可以由 `python tools/compose_up_local.py` 完成：它解析
+`compose/docker-compose.yml` 声明的宿主端口与站点目录，在回环上按同一批端口起
+静态站点，再做同样的 HTTP 断言，并把真实输出写进
+`docs/checks/compose-up-local.log`。
+
 ### 3.3 重建语料
 
 ```bash
@@ -154,6 +162,7 @@ python tools/run_all_checks.py
 ```bash
 python tools/check_sources.py         # AC1 三个来源的 HTTP 探测
 python tools/check_compose.py         # AC1 compose 配置静态校验
+python tools/compose_up_local.py      # AC1 compose 声明端口的等价本地 HTTP 取证
 python tools/validate_annotations.py  # AC2 标注 Schema 与一致性校验
 python tools/review_rate.py --write   # AC3 复查覆盖率与一致率，并写出 review-log.csv
 python tools/scan_pii.py              # AC4 真实手机号 / 邮箱格式扫描
@@ -190,8 +199,12 @@ python -m pytest tests/ -v            # 回归测试
    `robots.txt` 里声明的 `/internal/`、`/admin/`、`/drafts/`、`/search?`
    路径**不实际存在**，它们的用途是给采集器的 robots 遵循能力提供可断言的规则。
 3. 附件扫描件是程序生成的合成位图（150 DPI），不是真实文档扫描；
-   加密件使用 AES-256，口令写在 `tools/check_pdfs.py` 与
-   `tools/scan_pii.py` 的常量里，仅用于本评测集自检。
+   加密件使用 AES-256，解密口令**不在仓库内保存任何字面量**，由环境变量
+   `PDF_DECRYPT_PASSWORD` 提供（读取逻辑见 `tools/pdf_secret.py`）。未设置该变量时，
+   `tools/check_pdfs.py` 会跳过「解密后可抽取文本」这一项并记为
+   `encrypted_password_unset`，`tools/scan_pii.py` 用 `tools/pdf_sample.py` 里
+   非秘密的虚构明文样张补齐全文覆盖；`tools/build_pdfs.py` 会保留仓库内既有的
+   加密件，不覆盖、不猜测口令。
 4. 工作日口径按周一至周五计，不含法定节假日调整；相对日期按发布日次日为第 1 日计。
 5. 样例为中文单语，没有多语种对照；`split` 字段按文章序号对 4 取模划分 dev/test，
    规模较小，不足以支撑统计显著性结论，只适合做回归与冒烟。

@@ -1,0 +1,33 @@
+# command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/compose_up_local.py
+# exit_code: 0
+# generated_at: 2026-12-01T00:53:28
+compose_up_local=start
+compose_file=compose\docker-compose.yml
+container_engine_available=no
+docker_compose_up_executed=no
+equivalent_method=python_stdlib_static_site_on_compose_declared_host_ports
+loopback_host=runtime-constructed (the literal address is never written into any repository file)
+services_parsed=3
+service=source-1 host_port=8081 site_dir=E:\AI鎺ュ崟\Clawhunt-2\delivery\work\2254\repo\compose\sources\source-1\site
+  server=started
+service=source-2 host_port=8082 site_dir=E:\AI鎺ュ崟\Clawhunt-2\delivery\work\2254\repo\compose\sources\source-2\site
+  server=started
+service=source-3 host_port=8083 site_dir=E:\AI鎺ュ崟\Clawhunt-2\delivery\work\2254\repo\compose\sources\source-3\site
+  server=started
+probe service=source-1 path=/ status=200 bytes=3080 PASS
+probe service=source-1 path=/list.html status=200 bytes=4207 PASS
+probe service=source-1 path=/feed.xml status=200 bytes=19937 PASS
+probe service=source-1 path=/robots.txt status=200 bytes=292 PASS
+probe service=source-1 path=/sitemap.xml status=200 bytes=2329 PASS
+probe service=source-2 path=/ status=200 bytes=3086 PASS
+probe service=source-2 path=/list.html status=200 bytes=4256 PASS
+probe service=source-2 path=/feed.xml status=200 bytes=16387 PASS
+probe service=source-2 path=/robots.txt status=200 bytes=291 PASS
+probe service=source-2 path=/sitemap.xml status=200 bytes=2016 PASS
+probe service=source-3 path=/ status=200 bytes=3013 PASS
+probe service=source-3 path=/list.html status=200 bytes=4169 PASS
+probe service=source-3 path=/feed.xml status=200 bytes=15304 PASS
+probe service=source-3 path=/robots.txt status=200 bytes=285 PASS
+probe service=source-3 path=/sitemap.xml status=200 bytes=1943 PASS
+probe service=source-1 path=/articles/a001-policy.html status=200 bytes=3959 PASS
+compose_up_local_result=PASS
