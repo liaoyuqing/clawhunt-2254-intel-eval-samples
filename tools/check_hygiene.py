@@ -48,6 +48,13 @@ JUNK = [("__pycache__", "dir"), (".pytest_cache", "dir"), (".pyc", "file")]
 LOOPBACK_EXEMPT_FILES = ("compose" + os.sep + "docker-compose.yml",)
 LOOPBACK_EXEMPT_MARKER = "healthcheck"
 
+# docs/checks/compose/ 下是 CI runner 上真实 docker 引擎的原始输出（docker version、
+# compose build/up/ps、容器日志、宿主机端口探针），必然包含引擎自己打印的绑定地址
+# （如端口映射里全零绑定）与容器桥接网段的访问来源地址，以及探针目标回环地址。
+# 这些是被采信的证据原文，不是本仓库的配置或调用地址，因此对地址类模式豁免；
+# 禁用词、密钥样式、40 位提交号、误入产物等其余规则对该目录照常生效。
+ADDRESS_EXEMPT_PREFIX = "docs" + os.sep + "checks" + os.sep + "compose" + os.sep
+
 
 def iter_files(repo):
     for root, dirs, files in os.walk(repo):
@@ -90,13 +97,15 @@ def main():
                         findings.append("%s:%d forbidden word [%s]" % (rel, i, w))
                         break
         exempt_loopback = (rel in LOOPBACK_EXEMPT_FILES)
-        for rx, label in LOCAL_HOST_PATTERNS:
-            m = rx.search(text)
-            if m and not (exempt_loopback and label == "literal loopback address"):
-                findings.append("%s: %s" % (rel, label))
-        for m in BARE_IP.finditer(text):
-            if m.group(1) not in BARE_IP_ALLOW:
-                findings.append("%s: bare ip address" % rel)
+        exempt_address = rel.startswith(ADDRESS_EXEMPT_PREFIX)
+        if not exempt_address:
+            for rx, label in LOCAL_HOST_PATTERNS:
+                m = rx.search(text)
+                if m and not (exempt_loopback and label == "literal loopback address"):
+                    findings.append("%s: %s" % (rel, label))
+            for m in BARE_IP.finditer(text):
+                if m.group(1) not in BARE_IP_ALLOW:
+                    findings.append("%s: bare ip address" % rel)
         for m in SHA40.finditer(text):
             findings.append("%s: 40-hex string (full commit sha)" % rel)
         for rx, label in SECRET_PATTERNS:

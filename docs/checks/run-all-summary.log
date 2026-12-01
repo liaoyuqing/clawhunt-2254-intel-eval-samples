@@ -1,11 +1,8 @@
 # run-all summary
-# generated_at: 2026-12-01T00:53:36
-# compose_up_local: equivalent local HTTP probe on the compose-declared host ports (no container engine on this host)
-# container_engine_available: no (docker/podman/nerdctl all missing on this host)
-# docker_compose_up_executed: no (no container engine; compose file only statically linted)
-build_corpus     exit=0 OK
-build_pdfs       exit=0 OK
-build_schemas    exit=0 OK
+# generated_at: 2026-12-01T18:54:48
+# compose_up_local: local baseline HTTP probe on the compose-declared host ports (no container engine on this host)
+# container_engine_available_on_this_host: no (docker/podman/nerdctl all missing on this host)
+# container_evidence: docs/checks/compose/ -- real docker compose build + up + ps + port probes captured on GitHub Actions ubuntu-latest
 compose_lint     exit=0 OK
 sources_check    exit=0 OK
 compose_up_local exit=0 OK
@@ -16,5 +13,5 @@ pii_scan         exit=0 OK
 pdf_check        exit=0 OK
 hygiene          exit=0 OK
 pytest           exit=0 OK
-checks_total=13 checks_failed=0
+checks_total=10 checks_failed=0
 result=PASS

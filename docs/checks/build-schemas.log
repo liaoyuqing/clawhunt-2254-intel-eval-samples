@@ -1,5 +1,5 @@
 # command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/build_schemas.py
 # exit_code: 0
-# generated_at: 2026-12-01T00:53:23
+# generated_at: 2026-12-01T18:53:34
 wrote annotation.schema.json (bytes=6631)
 wrote edge_case.schema.json (bytes=3962)

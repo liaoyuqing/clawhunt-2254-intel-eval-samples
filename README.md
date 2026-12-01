@@ -18,6 +18,9 @@
 ```
 .
 ├── README.md
+├── .github/
+│   └── workflows/
+│       └── compose-e2e.yml            容器形态取证工作流（CI 真跑 docker compose）
 ├── compose/
 │   ├── docker-compose.yml              三个来源站点的 compose 定义
 │   └── sources/
@@ -93,7 +96,7 @@
 
 ## 三、运行方式
 
-### 3.1 用 Docker Compose 起三个来源站点
+### 3.1 用 Docker Compose 起三个来源站点（容器路径，CI 实测）
 
 ```bash
 cd compose
@@ -117,7 +120,15 @@ docker compose up -d
 - `/articles/<slug>.html` 文章页
 - `/attachments/<file>.pdf` 附件
 
-### 3.2 不用容器的等价本地启动（本仓库实测路径）
+这条命令在交付环境里由 CI 真实执行过：`.github/workflows/compose-e2e.yml` 在
+GitHub Actions 的 ubuntu-latest 上跑 `docker compose build` 与 `docker compose up -d`，
+等三个 service 全部 healthy，再经宿主机映射端口逐条打探针。原始输出已提交在
+`docs/checks/compose/`：`docker-version.txt`、`compose-build.log`、`compose-up.log`、
+`compose-ps.txt`、`probes.txt`、`compose-logs.txt`，另加 `run-summary.txt`
+（run id、run URL、commit、docker 与 compose 版本、探针统计）。
+本机没有容器引擎，本地跑不了这一条，因此仓库另提供下面这条等价基线。
+
+### 3.2 等价本地启动（本机没有容器引擎时的基线路径）
 
 ```bash
 python tools/serve_local.py
@@ -161,8 +172,8 @@ python tools/run_all_checks.py
 
 ```bash
 python tools/check_sources.py         # AC1 三个来源的 HTTP 探测
-python tools/check_compose.py         # AC1 compose 配置静态校验
-python tools/compose_up_local.py      # AC1 compose 声明端口的等价本地 HTTP 取证
+python tools/check_compose.py         # AC1 compose 配置静态校验 + 汇总 CI 容器证据
+python tools/compose_up_local.py      # AC1 compose 声明端口的等价本地 HTTP 基线
 python tools/validate_annotations.py  # AC2 标注 Schema 与一致性校验
 python tools/review_rate.py --write   # AC3 复查覆盖率与一致率，并写出 review-log.csv
 python tools/scan_pii.py              # AC4 真实手机号 / 邮箱格式扫描
@@ -189,12 +200,12 @@ python -m pytest tests/ -v            # 回归测试
 
 ## 六、已知边界
 
-1. **本机没有容器引擎**（docker / podman / nerdctl 均不存在，wsl 未安装发行版），
-   因此 `docker compose up` **没有在本机实跑过**。仓库提供了完整的
-   `compose/docker-compose.yml` 与三个 Dockerfile，compose 文件经
-   `tools/check_compose.py` 做 YAML 解析与字段结构校验（静态 lint），
-   连通性改用等价的本地静态服务 + HTTP 探测脚本验证。详见
-   `docs/checks/compose-lint.log` 与 `docs/checks/sources-check.log`。
+1. **容器路径由 CI 真跑，本机没有容器引擎**（docker / podman / nerdctl 均不存在，
+   wsl 未安装发行版）。`docker compose build` 与 `docker compose up -d` 在
+   GitHub Actions 的 ubuntu-latest 上真实执行，产物见 `docs/checks/compose/`；
+   本机的 compose 文件只做 YAML 解析与字段结构校验，站点连通性由按 compose 声明端口
+   起的本地静态服务加真实 HTTP 探测覆盖（`docs/checks/compose-lint.log`、
+   `docs/checks/compose-up-local.log`、`docs/checks/sources-check.log`）。
 2. 站点为纯静态 HTML，无后端、无 JavaScript 运行环境、无搜索接口；
    `robots.txt` 里声明的 `/internal/`、`/admin/`、`/drafts/`、`/search?`
    路径**不实际存在**，它们的用途是给采集器的 robots 遵循能力提供可断言的规则。

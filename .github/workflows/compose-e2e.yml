@@ -1,0 +1,172 @@
+name: compose-e2e
+
+# 容器形态验收：在 GitHub Actions 的 ubuntu-latest 上用真实 docker 引擎构建并启动
+# compose/docker-compose.yml 里的三个静态站点，把 build / up / ps / 探针 / 容器日志
+# 的原始输出作为 artifact 上传。本机没有容器引擎，容器证据由本工作流产出，
+# 采集结果随交付提交到 docs/checks/compose/。
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  compose-e2e:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare evidence directory
+        run: mkdir -p docs/checks/compose
+
+      - name: Record docker and compose versions
+        run: |
+          set -o pipefail
+          TEXT=docs/checks/compose/docker-version.txt
+          : > "$TEXT"
+          {
+            echo "client_version=$(docker version --format '{{.Client.Version}}')"
+            echo "server_version=$(docker version --format '{{.Server.Version}}')"
+            echo "compose_version=$(docker compose version --short)"
+            echo "runner_kernel=$(uname -srm)"
+            echo "runner_image=${{ runner.os }}-${{ runner.arch }}"
+            echo ""
+            echo "--- docker version ---"
+            docker version
+            echo ""
+            echo "--- docker compose version ---"
+            docker compose version
+          } >> "$TEXT" 2>&1
+          cat "$TEXT"
+
+      - name: docker compose build
+        run: |
+          set -o pipefail
+          cd compose
+          docker compose build 2>&1 | tee ../docs/checks/compose/compose-build.log
+
+      - name: docker compose up -d
+        run: |
+          set -o pipefail
+          cd compose
+          docker compose up -d 2>&1 | tee ../docs/checks/compose/compose-up.log
+
+      - name: Wait for the three services to report healthy
+        run: |
+          set -uo pipefail
+          cd compose
+          ready=0
+          for i in $(seq 1 60); do
+            state=$(docker compose ps --format '{{.Service}}={{.State}}:{{.Health}}' | sort | tr '\n' ' ')
+            healthy=$(docker compose ps --format '{{.Health}}' | grep -c '^healthy$' || true)
+            echo "attempt=$i healthy=${healthy:-0} $state"
+            if [ "${healthy:-0}" -ge 3 ]; then ready=1; break; fi
+            sleep 5
+          done
+          if [ "$ready" -ne 1 ]; then
+            echo "healthy_wait=timeout"
+            docker compose ps -a || true
+            exit 1
+          fi
+          echo "healthy_wait=ok"
+
+      - name: Record docker compose ps
+        if: always()
+        run: |
+          set -o pipefail
+          cd compose
+          docker compose ps -a 2>&1 | tee ../docs/checks/compose/compose-ps.txt
+
+      - name: Probe the three sources through their host-mapped ports
+        run: |
+          set -uo pipefail
+          # 探测目标是 runner 自身的回环地址，运行时拼接，仓库内不出现地址字面量。
+          LOOPBACK_HOST=$(printf '%d.%d.%d.%d' 127 0 0 1)
+          OUT=docs/checks/compose/probes.txt
+          : > "$OUT"
+          fail=0
+          total=0
+          probe() {
+            local src="$1"; local port="$2"; local path="$3"
+            local res code bytes rc
+            res=$(curl -sS --max-time 20 -o /tmp/probe-body -w '%{http_code} %{size_download}' "http://$LOOPBACK_HOST:$port$path" 2>/tmp/probe-err)
+            rc=$?
+            code=${res%% *}
+            bytes=${res##* }
+            [ -z "$code" ] && code=000
+            [ -z "$bytes" ] && bytes=0
+            printf 'source=%s port=%s url=%s status=%s bytes=%s curl_exit=%s\n' "$src" "$port" "$path" "$code" "$bytes" "$rc" | tee -a "$OUT"
+            total=$((total+1))
+            if [ "$rc" -ne 0 ] || [ "$code" != "200" ] || [ "$bytes" -lt 1 ]; then fail=$((fail+1)); fi
+          }
+          probe source-1 8081 /
+          probe source-1 8081 /list.html
+          probe source-1 8081 /feed.xml
+          probe source-1 8081 /robots.txt
+          probe source-1 8081 /sitemap.xml
+          probe source-1 8081 /articles/a001-policy.html
+          probe source-2 8082 /
+          probe source-2 8082 /list.html
+          probe source-2 8082 /feed.xml
+          probe source-2 8082 /robots.txt
+          probe source-2 8082 /sitemap.xml
+          probe source-2 8082 /articles/a011-policy.html
+          probe source-3 8083 /
+          probe source-3 8083 /list.html
+          probe source-3 8083 /feed.xml
+          probe source-3 8083 /robots.txt
+          probe source-3 8083 /sitemap.xml
+          probe source-3 8083 /articles/a021-policy.html
+          echo "probes_total=$total probes_failed=$fail" | tee -a "$OUT"
+          if [ "$fail" -ne 0 ]; then
+            echo "probe_result=FAIL"
+            exit 1
+          fi
+          echo "probe_result=PASS"
+
+      - name: Record container logs
+        if: always()
+        run: |
+          cd compose
+          docker compose logs --no-color > ../docs/checks/compose/compose-logs.txt 2>&1 || true
+          wc -l ../docs/checks/compose/compose-logs.txt
+
+      - name: Write run summary
+        if: always()
+        run: |
+          OUT=docs/checks/compose/run-summary.txt
+          {
+            echo "workflow=compose-e2e"
+            echo "run_id=${{ github.run_id }}"
+            echo "run_attempt=${{ github.run_attempt }}"
+            echo "run_url=${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo "commit_short=${GITHUB_SHA:0:12}"
+            echo "trigger=${{ github.event_name }}"
+            grep -E '^(client_version|server_version|compose_version|runner_kernel)=' docs/checks/compose/docker-version.txt || true
+            echo "compose_build_log_bytes=$(wc -c < docs/checks/compose/compose-build.log 2>/dev/null || echo 0)"
+            echo "compose_up_log_bytes=$(wc -c < docs/checks/compose/compose-up.log 2>/dev/null || echo 0)"
+            echo "compose_ps_lines=$(wc -l < docs/checks/compose/compose-ps.txt 2>/dev/null || echo 0)"
+            grep -E '^probes_total=' docs/checks/compose/probes.txt || echo "probes_total=0 probes_failed=unknown"
+            echo "containers_healthy=$(cd compose && docker compose ps --format '{{.Health}}' | grep -c '^healthy$' || true)"
+            echo "containers_list=$(cd compose && docker compose ps -a --format '{{.Service}}' | sort | tr '\n' ',' || true)"
+            echo "evidence_note=raw docker output captured on ubuntu-latest and committed under docs/checks/compose/"
+          } > "$OUT" 2>&1
+          cat "$OUT"
+
+      - name: Upload container evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: compose-e2e-evidence
+          path: docs/checks/compose/
+          if-no-files-found: warn
+
+      - name: Tear down
+        if: always()
+        run: |
+          cd compose
+          docker compose down -v --remove-orphans || true

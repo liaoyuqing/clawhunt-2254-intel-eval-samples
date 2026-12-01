@@ -1,24 +1,24 @@
 # command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/check_sources.py
 # exit_code: 0
-# generated_at: 2026-12-01T00:53:25
-source source-1 / OK 200 / /            /   3080 bytes /   3 ms
-source source-1 / OK 200 / /list.html   /   4207 bytes /   2 ms
+# generated_at: 2026-12-01T18:54:41
+source source-1 / OK 200 / /            /   3080 bytes /  15 ms
+source source-1 / OK 200 / /list.html   /   4207 bytes /  15 ms
 source source-1 / OK 200 / /feed.xml    /  19937 bytes /   0 ms
-source source-1 / OK 200 / /robots.txt  /    292 bytes /  23 ms
+source source-1 / OK 200 / /robots.txt  /    292 bytes /   0 ms
 source source-2 / OK 200 / /            /   3086 bytes /  16 ms
 source source-2 / OK 200 / /list.html   /   4256 bytes /   1 ms
-source source-2 / OK 200 / /feed.xml    /  16387 bytes /   1 ms
-source source-2 / OK 200 / /robots.txt  /    291 bytes /  26 ms
-source source-3 / OK 200 / /            /   3013 bytes /  14 ms
-source source-3 / OK 200 / /list.html   /   4169 bytes /  14 ms
-source source-3 / OK 200 / /feed.xml    /  15304 bytes /  17 ms
-source source-3 / OK 200 / /robots.txt  /    285 bytes /  13 ms
+source source-2 / OK 200 / /feed.xml    /  16387 bytes /  14 ms
+source source-2 / OK 200 / /robots.txt  /    291 bytes /   0 ms
+source source-3 / OK 200 / /            /   3013 bytes /  15 ms
+source source-3 / OK 200 / /list.html   /   4169 bytes /  16 ms
+source source-3 / OK 200 / /feed.xml    /  15304 bytes /  15 ms
+source source-3 / OK 200 / /robots.txt  /    285 bytes /  15 ms
 source source-1 / OK 200 / /list-2.html /   4329 bytes /  15 ms
-source source-1 / OK 200 / /list-3.html /   3619 bytes /  14 ms
+source source-1 / OK 200 / /list-3.html /   3619 bytes /  15 ms
 source source-2 / OK 200 / /list-2.html /   4332 bytes /  15 ms
-source source-2 / OK 200 / /list-3.html /   2144 bytes /   2 ms
-source source-3 / OK 200 / /list-2.html /   4304 bytes /  13 ms
-source source-3 / OK 200 / /list-3.html /   1791 bytes /  16 ms
+source source-2 / OK 200 / /list-3.html /   2144 bytes /  15 ms
+source source-3 / OK 200 / /list-2.html /   4304 bytes /  16 ms
+source source-3 / OK 200 / /list-3.html /   1791 bytes /  15 ms
 endpoints_ok=12/12
 paging_ok=6/6
 sources_check_result=PASS

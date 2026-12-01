@@ -1,6 +1,6 @@
 # command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/check_pdfs.py
 # exit_code: 0
-# generated_at: 2026-12-01T00:53:30
+# generated_at: 2026-12-01T18:54:45
 pdf_password_source=env:PDF_DECRYPT_PASSWORD
 pdf_password_note=environment variable PDF_DECRYPT_PASSWORD is not set; decrypt-then-extract assertion skipped
 pdf-01   policy-apply-form-a002.pdf         kind=text      bytes=46110   pages=1 encrypted=False chars=192   text

@@ -1,6 +1,6 @@
 # command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/scan_pii.py --self-test
 # exit_code: 0
-# generated_at: 2026-12-01T00:53:29
+# generated_at: 2026-12-01T18:54:44
 self_test (negative control):
   mobile_real_format   detected=True  kind=mobile
   email_real_format    detected=True  kind=email

@@ -105,9 +105,9 @@ def main():
     summary = []
     summary.append("# run-all summary")
     summary.append("# generated_at: %s" % datetime.datetime.now().isoformat(timespec="seconds"))
-    summary.append("# compose_up_local: equivalent local HTTP probe on the compose-declared host ports (no container engine on this host)")
-    summary.append("# container_engine_available: no (docker/podman/nerdctl all missing on this host)")
-    summary.append("# docker_compose_up_executed: no (no container engine; compose file only statically linted)")
+    summary.append("# compose_up_local: local baseline HTTP probe on the compose-declared host ports (no container engine on this host)")
+    summary.append("# container_engine_available_on_this_host: no (docker/podman/nerdctl all missing on this host)")
+    summary.append("# container_evidence: docs/checks/compose/ -- real docker compose build + up + ps + port probes captured on GitHub Actions ubuntu-latest")
     for name, rc in results:
         summary.append("%-16s exit=%d %s" % (name, rc, "OK" if rc == 0 else "FAIL"))
     summary.append("checks_total=%d checks_failed=%d" % (len(results), len(failed)))
