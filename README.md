@@ -157,8 +157,11 @@ python tools/build_pdfs.py --out .     # 6 个 PDF 附件
 python tools/build_schemas.py          # 两个 JSON Schema
 ```
 
-重建是幂等的：同样输入产出同样的文件。语料数据源在 `tools/data_policy.py`、
-`tools/data_news.py`、`tools/data_edge.py` 三张表里，站点渲染在 `tools/render.py`。
+重建可复现：站点 HTML、标注 JSONL 与两个 Schema 重建后与仓库内文件逐字节相同；
+6 个 PDF 附件的页数、文本层内容与字节数一致，但 PDF 内部的创建时间与文件 ID 记录的是
+重建时刻，所以哈希会变——比对 PDF 时看 `python tools/check_pdfs.py` 的输出，不要比哈希。
+语料数据源在 `tools/data_policy.py`、`tools/data_news.py`、`tools/data_edge.py` 三张表里，
+站点渲染在 `tools/render.py`。
 
 ## 四、检查与测试
 

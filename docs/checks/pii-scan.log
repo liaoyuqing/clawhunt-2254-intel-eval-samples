@@ -1,9 +1,9 @@
 # command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/scan_pii.py
 # exit_code: 0
-# generated_at: 2026-12-01T19:16:58
+# generated_at: 2026-12-01T19:46:22
 encrypted_sample_plaintext_source=tools/pdf_sample.py (non-secret fictional sample)
 scan_repo=E:\AI接单\Clawhunt-2\delivery\work\2254\r2
-scanned_files=161 scanned_bytes=1219227
+scanned_files=161 scanned_bytes=1219433
 pdf_files=6 pdf_text_layers_extracted=4 encrypted_password_unset=1
 pdf_password_source=env:PDF_DECRYPT_PASSWORD
 mobile_pattern=(?<![0-9])1[3-9][0-9]{9}(?![0-9])

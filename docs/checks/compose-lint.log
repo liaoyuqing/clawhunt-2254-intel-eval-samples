@@ -1,6 +1,6 @@
 # command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/check_compose.py
 # exit_code: 0
-# generated_at: 2026-12-01T19:16:54
+# generated_at: 2026-12-01T19:46:18
 compose_file=compose\docker-compose.yml
 yaml_parse=OK
 services=3 source-1,source-2,source-3
