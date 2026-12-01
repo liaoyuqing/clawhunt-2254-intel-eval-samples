@@ -1,13 +1,14 @@
 # command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/check_compose.py
 # exit_code: 0
-# generated_at: 2026-12-01T18:54:40
+# generated_at: 2026-12-01T19:16:54
 compose_file=compose\docker-compose.yml
 yaml_parse=OK
 services=3 source-1,source-2,source-3
 service source-1: image=clawhunt-2254/source-1:local build.context=./sources/source-1 build.dockerfile=Dockerfile ports=['8081:80'] volumes=['./sources/source-1/site:/usr/share/nginx/html:ro']
 service source-2: image=clawhunt-2254/source-2:local build.context=./sources/source-2 build.dockerfile=Dockerfile ports=['8082:80'] volumes=['./sources/source-2/site:/usr/share/nginx/html:ro']
 service source-3: image=clawhunt-2254/source-3:local build.context=./sources/source-3 build.dockerfile=Dockerfile ports=['8083:80'] volumes=['./sources/source-3/site:/usr/share/nginx/html:ro']
-ci_container_evidence=absent (docs/checks/compose/probes.txt not found)
+ci_container_evidence=docs/checks/compose/
+ci_probes_total=18 ci_probes_status_200=18
 engine_probe docker=MISSING
 engine_probe podman=MISSING
 engine_probe nerdctl=MISSING

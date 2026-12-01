@@ -1,6 +1,6 @@
 # command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/compose_up_local.py
 # exit_code: 0
-# generated_at: 2026-12-01T18:54:43
+# generated_at: 2026-12-01T19:16:57
 compose_up_local=start
 compose_file=compose\docker-compose.yml
 container_engine_available_on_this_host=no
@@ -9,11 +9,11 @@ container_evidence=docs/checks/compose/ (real docker on GitHub Actions ubuntu-la
 equivalent_method=python_stdlib_static_site_on_compose_declared_host_ports
 loopback_host=runtime-constructed (the literal address is never written into any repository file)
 services_parsed=3
-service=source-1 host_port=8081 site_dir=E:\AI接单\Clawhunt-2\delivery\work\2254\r1\compose\sources\source-1\site
+service=source-1 host_port=8081 site_dir=E:\AI接单\Clawhunt-2\delivery\work\2254\r2\compose\sources\source-1\site
   server=started
-service=source-2 host_port=8082 site_dir=E:\AI接单\Clawhunt-2\delivery\work\2254\r1\compose\sources\source-2\site
+service=source-2 host_port=8082 site_dir=E:\AI接单\Clawhunt-2\delivery\work\2254\r2\compose\sources\source-2\site
   server=started
-service=source-3 host_port=8083 site_dir=E:\AI接单\Clawhunt-2\delivery\work\2254\r1\compose\sources\source-3\site
+service=source-3 host_port=8083 site_dir=E:\AI接单\Clawhunt-2\delivery\work\2254\r2\compose\sources\source-3\site
   server=started
 probe service=source-1 path=/ status=200 bytes=3080 PASS
 probe service=source-1 path=/list.html status=200 bytes=4207 PASS

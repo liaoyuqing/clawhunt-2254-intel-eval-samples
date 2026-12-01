@@ -1,0 +1,4 @@
+NAME                    IMAGE                          COMMAND                  SERVICE    CREATED         STATUS                   PORTS
+clawhunt2254-source-1   clawhunt-2254/source-1:local   "/docker-entrypoint.…"   source-1   6 seconds ago   Up 6 seconds (healthy)   0.0.0.0:8081->80/tcp, [::]:8081->80/tcp
+clawhunt2254-source-2   clawhunt-2254/source-2:local   "/docker-entrypoint.…"   source-2   6 seconds ago   Up 6 seconds (healthy)   0.0.0.0:8082->80/tcp, [::]:8082->80/tcp
+clawhunt2254-source-3   clawhunt-2254/source-3:local   "/docker-entrypoint.…"   source-3   6 seconds ago   Up 6 seconds (healthy)   0.0.0.0:8083->80/tcp, [::]:8083->80/tcp

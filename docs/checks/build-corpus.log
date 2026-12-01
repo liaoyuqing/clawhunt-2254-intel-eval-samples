@@ -1,6 +1,6 @@
 # command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/build_corpus.py --out .
 # exit_code: 0
-# generated_at: 2026-12-01T18:53:33
+# generated_at: 2026-12-01T19:16:44
 articles=60 annotations=60 edge_cases=13
   source-1: 28 pages, 3 list pages, domain=gov-a.example
   source-2: 23 pages, 3 list pages, domain=assoc-b.example

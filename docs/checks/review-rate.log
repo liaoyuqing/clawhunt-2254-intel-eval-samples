@@ -1,6 +1,6 @@
 # command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/review_rate.py --write
 # exit_code: 0
-# generated_at: 2026-12-01T18:54:44
+# generated_at: 2026-12-01T19:16:58
 second_review_scope=20/60 articles
 coverage=20/60=33.3%
 deadline_agreement_scope=10 (reviewed articles that carry a deadline)

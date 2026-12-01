@@ -1,0 +1,17 @@
+workflow=compose-e2e
+run_id=46633703898
+run_attempt=1
+run_url=https://github.com/liaoyuqing/clawhunt-2254-intel-eval-samples/actions/runs/46633703898
+commit_short=1d6b113becc6
+trigger=push
+client_version=29.4.2
+server_version=29.4.2
+compose_version=5.1.3
+runner_kernel=Linux 7.0.0-1020-azure x86_64
+compose_build_log_bytes=7899
+compose_up_log_bytes=579
+compose_ps_lines=4
+probes_total=18 probes_failed=0
+containers_healthy=3
+containers_list=source-1,source-2,source-3,
+evidence_note=raw docker output captured on ubuntu-latest and committed under docs/checks/compose/

@@ -1,0 +1,19 @@
+source=source-1 port=8081 url=/ status=200 bytes=3080 curl_exit=0
+source=source-1 port=8081 url=/list.html status=200 bytes=4207 curl_exit=0
+source=source-1 port=8081 url=/feed.xml status=200 bytes=19937 curl_exit=0
+source=source-1 port=8081 url=/robots.txt status=200 bytes=292 curl_exit=0
+source=source-1 port=8081 url=/sitemap.xml status=200 bytes=2329 curl_exit=0
+source=source-1 port=8081 url=/articles/a001-policy.html status=200 bytes=3959 curl_exit=0
+source=source-2 port=8082 url=/ status=200 bytes=3086 curl_exit=0
+source=source-2 port=8082 url=/list.html status=200 bytes=4256 curl_exit=0
+source=source-2 port=8082 url=/feed.xml status=200 bytes=16387 curl_exit=0
+source=source-2 port=8082 url=/robots.txt status=200 bytes=291 curl_exit=0
+source=source-2 port=8082 url=/sitemap.xml status=200 bytes=2016 curl_exit=0
+source=source-2 port=8082 url=/articles/a011-policy.html status=200 bytes=3693 curl_exit=0
+source=source-3 port=8083 url=/ status=200 bytes=3013 curl_exit=0
+source=source-3 port=8083 url=/list.html status=200 bytes=4169 curl_exit=0
+source=source-3 port=8083 url=/feed.xml status=200 bytes=15304 curl_exit=0
+source=source-3 port=8083 url=/robots.txt status=200 bytes=285 curl_exit=0
+source=source-3 port=8083 url=/sitemap.xml status=200 bytes=1943 curl_exit=0
+source=source-3 port=8083 url=/articles/a021-policy.html status=200 bytes=3585 curl_exit=0
+probes_total=18 probes_failed=0

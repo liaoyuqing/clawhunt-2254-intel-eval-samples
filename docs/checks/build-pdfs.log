@@ -1,6 +1,6 @@
 # command: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/build_pdfs.py --out .
 # exit_code: 0
-# generated_at: 2026-12-01T18:53:34
+# generated_at: 2026-12-01T19:16:45
 pdfs=5
   pdf-01 policy-apply-form-a002.pdf kind=text bytes=46110
   pdf-02 policy-guide-a009.pdf kind=text bytes=52185

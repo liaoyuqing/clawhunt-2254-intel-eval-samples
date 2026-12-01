@@ -52,7 +52,9 @@ LOOPBACK_EXEMPT_MARKER = "healthcheck"
 # compose build/up/ps、容器日志、宿主机端口探针），必然包含引擎自己打印的绑定地址
 # （如端口映射里全零绑定）与容器桥接网段的访问来源地址，以及探针目标回环地址。
 # 这些是被采信的证据原文，不是本仓库的配置或调用地址，因此对地址类模式豁免；
-# 禁用词、密钥样式、40 位提交号、误入产物等其余规则对该目录照常生效。
+# 40 位十六进制同理：`docker version` 原文里 containerd / runc / docker-init 的 GitCommit
+# 是上游组件版本号，属于公开信息，不是本仓库的内容标识；为保持证据原文不改写，该目录豁免此项。
+# 禁用词、密钥样式、误入产物等其余规则对该目录照常生效。
 ADDRESS_EXEMPT_PREFIX = "docs" + os.sep + "checks" + os.sep + "compose" + os.sep
 
 
@@ -106,8 +108,9 @@ def main():
             for m in BARE_IP.finditer(text):
                 if m.group(1) not in BARE_IP_ALLOW:
                     findings.append("%s: bare ip address" % rel)
-        for m in SHA40.finditer(text):
-            findings.append("%s: 40-hex string (full commit sha)" % rel)
+        if not exempt_address:
+            for m in SHA40.finditer(text):
+                findings.append("%s: 40-hex string (full commit sha)" % rel)
         for rx, label in SECRET_PATTERNS:
             if rx.search(text):
                 findings.append("%s: possible %s" % (rel, label))

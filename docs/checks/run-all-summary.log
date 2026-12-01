@@ -1,5 +1,5 @@
 # run-all summary
-# generated_at: 2026-12-01T18:54:48
+# generated_at: 2026-12-01T19:17:02
 # compose_up_local: local baseline HTTP probe on the compose-declared host ports (no container engine on this host)
 # container_engine_available_on_this_host: no (docker/podman/nerdctl all missing on this host)
 # container_evidence: docs/checks/compose/ -- real docker compose build + up + ps + port probes captured on GitHub Actions ubuntu-latest
